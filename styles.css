@@ -237,3 +237,14 @@
 }
 
 #manual-report { width: 100%; margin-top: 18px; padding: 12px; border-radius: 8px; font: inherit; }
+
+/* Nova marca ID3 Tech no Fast Assessment */
+.fast-assessment .brand { gap: 0; }
+.fast-assessment .brand img.brand-logo { width: auto; height: 44px; border: 0; border-radius: 0; object-fit: contain; }
+.fast-assessment .assessment-shield { padding: 0; border: 0; border-radius: 28px; background: transparent; box-shadow: 0 0 46px #89aaff66; overflow: hidden; }
+.fast-assessment .assessment-shield img { border-radius: 28px; }
+@media (max-width: 640px) {
+  .fast-assessment .brand img.brand-logo { height: 38px; }
+  .fast-assessment .assessment-shield { border-radius: 16px; }
+  .fast-assessment .assessment-shield img { border-radius: 16px; }
+}

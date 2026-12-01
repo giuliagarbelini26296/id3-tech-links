@@ -1,4 +1,4 @@
-/* ID3 TECH Fast Assessment — offline-friendly, no third-party scripts or automatic transmission. */
+/* ID3 Tech Fast Assessment — offline-friendly, no third-party scripts or automatic transmission. */
 (() => {
   'use strict';
   const questions = [
@@ -90,7 +90,7 @@
     const data=new FormData(form);
     const selected=idx=>{const v=values[idx];return answerOptions.find(x=>x[1]===v)[0];};
     report=[
-      'ID3 TECH — Fast Assessment (autoavaliação inicial)',
+      'ID3 Tech — Fast Assessment (autoavaliação inicial)',
       'Nome: '+data.get('nome'), 'Empresa: '+data.get('empresa'), 'E-mail: '+data.get('email'),
       'Setor: '+data.get('setor'), 'Função: '+data.get('cargo'),
       'Faturamento anual: '+data.get('faturamento'), 'Equipe: '+data.get('colaboradores'),
@@ -100,7 +100,7 @@
       '', 'Solicito uma conversa para avaliação consultiva conforme o porte da empresa.'
     ].join('\n');
     const minimalMessage=[
-      'Olá! Preenchi o Fast Assessment da ID3 TECH e gostaria de conversar.',
+      'Olá! Preenchi o Fast Assessment da ID3 Tech e gostaria de conversar.',
       'Empresa: '+data.get('empresa'), 'Contato: '+data.get('nome'),
       'E-mail: '+data.get('email'),
       'Pontuação inicial: '+average.toFixed(1).replace('.',',')+'/5 ('+level+').',
@@ -115,7 +115,7 @@
     showStep(3);
   });
   function authorizeSend(){
-    if(!$('sendConsent').checked){$('consentMsg').textContent='Marque a autorização acima antes de compartilhar seus dados com a ID3 TECH.';$('sendConsent').focus();return false;}
+    if(!$('sendConsent').checked){$('consentMsg').textContent='Marque a autorização acima antes de compartilhar seus dados com a ID3 Tech.';$('sendConsent').focus();return false;}
     $('consentMsg').textContent='';return true;
   }
   $('sendWhatsapp').addEventListener('click',()=>{if(authorizeSend())window.open($('sendWhatsapp').dataset.url,'_blank','noopener,noreferrer')});
